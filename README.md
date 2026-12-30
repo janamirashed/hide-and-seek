@@ -9,8 +9,8 @@
 [![TypeScript](https://img.shields.io/badge/TypeScript-5.9-3178C6?style=flat-square&logo=typescript&logoColor=white)](https://www.typescriptlang.org/)
 
 <sub>
+<a href="#demo"><b>Demo</b></a> &nbsp;·&nbsp;
 <a href="#overview">Overview</a> &nbsp;·&nbsp;
-<a href="#screenshots">Screenshots</a> &nbsp;·&nbsp;
 <a href="#features">Features</a> &nbsp;·&nbsp;
 <a href="#tech-stack">Tech Stack</a> &nbsp;·&nbsp;
 <a href="#structure">Structure</a> &nbsp;·&nbsp;
@@ -27,12 +27,15 @@ A two-player zero-sum game where the computer computes optimal mixed strategies 
 
 The game models a classic hide-and-seek scenario as a zero-sum matrix game. Given a set of hiding spots with difficulty ratings, the Spring Boot backend constructs a payoff matrix, solves for the Nash equilibrium mixed strategies via a two-phase Simplex LP, and plays rounds where user choices are resolved against the computer's optimal probability distribution. Two map modes change how the payoff matrix is constructed.
 
-## Screenshots
+## Demo
 
-<div align="center">
-  <img src="frontend/hide_and_seek/public/assets/main_interface_1D.png" width="49%" alt="1D Linear Map" />
-  <img src="frontend/hide_and_seek/public/assets/main_interface_2D.png" width="49%" alt="2D Grid Map" />
-</div>
+<p align="center">
+  <img src="docs/demo.gif" alt="Hide and Seek demo" width="100%">
+</p>
+
+<p align="center">
+  <sub>Full-resolution 1080p video: <a href="docs/demo.mp4">docs/demo.mp4</a> &nbsp;·&nbsp; Screenshots: <a href="frontend/hide_and_seek/public/assets/">frontend/hide_and_seek/public/assets/</a></sub>
+</p>
 
 ## Features
 
@@ -60,6 +63,9 @@ The game models a classic hide-and-seek scenario as a zero-sum matrix game. Give
 ```text
 hide-and-seek/
 ├── .github/workflows/ci.yml
+├── docs/
+│   ├── demo.gif
+│   └── demo.mp4
 ├── backend/
 │   ├── pom.xml
 │   └── src/
